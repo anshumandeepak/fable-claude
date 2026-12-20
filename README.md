@@ -48,7 +48,7 @@ Product preview
 
 <sub>A responsive experience designed for smaller screens.</sub>
 
-<br/><img src="mobile-view.png" width="48%" alt="Fable Claude — Mobile experience"/><br/><br/>
+<br/><img src="mobw.png" width="48%" alt="Fable Claude — Mobile experience"/><br/><br/>
 
 ---
 
