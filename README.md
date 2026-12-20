@@ -9,7 +9,7 @@
 
 <br/><br/>
 
-<sub><b>AN INDEPENDENT AI EXPERIENCE · BUILT FOR EVERYDAY USE</b></sub>
+<sub><b>AN INDEPENDENT AI EXPERIENCE · BUILT FOR Programming</b></sub>
 
 <br/><br/>
 
@@ -34,7 +34,7 @@
 
 Fable Claude brings AI conversations into a clean,<br/>accessible workspace that feels simple from the first tap.
 
-Start a chat, explore available models, or upload a file.<br/>Nothing gets in the way of the conversation.
+Start a chat, explore every models, or upload a file.<br/>Nothing gets in the way of the conversation.
 
 </div>
 
@@ -220,7 +220,7 @@ Start a chat, explore available models, or upload a file.<br/>Nothing gets in th
 
 <br/><br/>
 
-<sub>Made with care by the Fable Claude project.</sub><br/>
+<sub>Fable Claude project (blue dart).</sub><br/>
 <sub>© 2026 Fable Claude</sub>
 
 </div>
