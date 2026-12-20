@@ -46,7 +46,7 @@ Explore the Fable Claude interface.
 
 <p align="center">
   <img src="chat-interface.png" alt="Fable Claude Chat Interface" width="100%">
-</p>📱 4. Mobile Experience
+</p>📱 4. Reasoning Panel 
 
 <p align="center">
   <img src="mobile-view.png" alt="Fable Claude Mobile Experience" width="100%">
