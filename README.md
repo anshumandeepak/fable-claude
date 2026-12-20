@@ -1,126 +1,232 @@
-<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:F5F0E8,100:EAE2D6&height=210&section=header&text=FABLE%20CLAUDE&fontSize=54&fontColor=29251F&fontAlignY=40&desc=Thoughtful%20AI.%20A%20simpler%20experience.&descSize=15&descColor=756B60&animation=fadeIn" width="100%" /><br/><img src="https://readme-typing-svg.demolab.com?font=Georgia&weight=400&size=19&duration=3200&pause=1100&color=B56B4B&center=true&vCenter=true&width=650&lines=A+calmer+way+to+experience+AI.;Thoughtful+design.+Simple+conversations.;Your+AI+workspace%2C+wherever+you+are." alt="Fable Claude animated introduction"/><br/><br/>
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F5F0E8,50:EFE7DA,100:EAE2D6&height=240&section=header&text=FABLE%20CLAUDE&fontSize=58&fontColor=29251F&fontAlignY=38&desc=Thoughtful%20AI.%20A%20simpler%20experience.&descSize=16&descAlignY=58&descColor=756B60&animation=fadeIn" width="100%" alt="Fable Claude banner" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Georgia&weight=400&size=20&duration=3200&pause=1100&color=B56B4B&center=true&vCenter=true&width=680&lines=A+calmer+way+to+experience+AI.;Thoughtful+design.+Simple+conversations.;Your+AI+workspace%2C+wherever+you+are." alt="Fable Claude animated introduction" />
+
+<br/>
 
 <a href="https://fableclaude.netlify.app/">
-<img src="https://img.shields.io/badge/OPEN%20FABLE%20CLAUDE-29251F?style=for-the-badge&logo=googlechrome&logoColor=F5F0E8" />
+  <img src="https://img.shields.io/badge/OPEN%20FABLE%20CLAUDE-29251F?style=for-the-badge&logo=googlechrome&logoColor=F5F0E8" alt="Open Fable Claude" />
 </a>
 &nbsp;
-<a href="#product-preview">
-<img src="https://img.shields.io/badge/EXPLORE%20THE%20INTERFACE-D97757?style=for-the-badge" />
-</a><br/><br/>
+<a href="#-product-preview">
+  <img src="https://img.shields.io/badge/EXPLORE%20THE%20INTERFACE-D97757?style=for-the-badge" alt="Explore the interface" />
+</a>
 
-<sub>AN INDEPENDENT AI EXPERIENCE · BUILT FOR EVERYDAY USE</sub>
+<br/><br/>
 
-</div>---
+<sub><b>AN INDEPENDENT AI EXPERIENCE &nbsp;·&nbsp; BUILT FOR EVERYDAY USE</b></sub>
 
-The experience
+<br/><br/>
 
-Fable Claude brings AI conversations into a clean, accessible workspace. Its interface is designed to feel simple and intuitive, whether you're starting a conversation, exploring available models, or working with uploaded files.
+<a href="#-the-experience">Experience</a> &nbsp;·&nbsp;
+<a href="#-product-preview">Preview</a> &nbsp;·&nbsp;
+<a href="#-features">Features</a> &nbsp;·&nbsp;
+<a href="#-designed-for-your-devices">Devices</a> &nbsp;·&nbsp;
+<a href="#-design-principles">Design</a>
 
-Product preview
+</div>
 
-<a id="product-preview"></a>
+<br/>
 
-<div align="center">01 — HOME
+---
+
+## ✦ The Experience
+
+<div align="center">
+
+> *Fable Claude brings AI conversations into a clean, accessible workspace.*
+> *Simple to start, intuitive to use, and pleasant to return to.*
+
+</div>
+
+Whether you're starting a conversation, exploring available models, or working with uploaded files, every part of the interface is designed to stay out of your way, so the **conversation** is always the focus.
+
+<br/>
+
+---
+
+## ✦ Product Preview
+
+<div align="center">
+
+### 01 &nbsp;·&nbsp; Home
 
 <sub>Your starting point. A clean introduction to the Fable Claude experience.</sub>
 
-<br/><img src="homepage.png" width="100%" alt="Fable Claude — Home page"/><br/><br/>
+<br/><br/>
 
----
+<img src="homepage.png" width="100%" alt="Fable Claude — Home page" />
 
-02 — LOGIN
+<br/><br/>
+
+### 02 &nbsp;·&nbsp; Login
 
 <sub>A simple entry point to your personal AI workspace.</sub>
 
-<br/><img src="login.png" width="85%" alt="Fable Claude — Login screen"/><br/><br/>
+<br/><br/>
 
----
+<img src="login.png" width="85%" alt="Fable Claude — Login screen" />
 
-03 — CHAT INTERFACE
+<br/><br/>
+
+### 03 &nbsp;·&nbsp; Chat Interface
 
 <sub>The main workspace for conversations and AI interactions.</sub>
 
-<br/><img src="chat-interface.png" width="100%" alt="Fable Claude — Chat interface"/><br/><br/>
+<br/><br/>
 
----
+<img src="chat-interface.png" width="100%" alt="Fable Claude — Chat interface" />
 
-04 — MOBILE EXPERIENCE
+<br/><br/>
+
+### 04 &nbsp;·&nbsp; Mobile Experience
 
 <sub>A responsive experience designed for smaller screens.</sub>
 
-<br/><img src="mobw.png" width="48%" alt="Fable Claude — Mobile experience"/><br/><br/>
+<br/><br/>
 
----
+<img src="mobile-view.png" width="48%" alt="Fable Claude — Mobile experience" />
 
-05 — FEATURES
+<br/><br/>
+
+### 05 &nbsp;·&nbsp; Features
 
 <sub>A closer look at the tools and capabilities available.</sub>
 
-<br/><img src="features.png" width="100%" alt="Fable Claude — Features"/></div>---
+<br/><br/>
 
-Features
+<img src="features.png" width="100%" alt="Fable Claude — Features" />
+
+</div>
+
+<br/>
+
+---
+
+## ✦ Features
 
 <table>
 <tr>
-<td width="50%">AI conversations
+<td width="50%" valign="top">
 
-Chat through a simple interface.
+### 💬 &nbsp;AI Conversations
+Chat through a simple, distraction-free interface.
 
 </td>
-<td width="50%">Model access
+<td width="50%" valign="top">
 
-Explore available Claude models.
+### 🧠 &nbsp;Model Access
+Explore the available Claude models.
 
 </td>
 </tr>
 <tr>
-<td width="50%">Chat history
+<td width="50%" valign="top">
 
-Keep track of previous conversations.
+### 🕘 &nbsp;Chat History
+Keep track of your previous conversations.
 
 </td>
-<td width="50%">File uploads
+<td width="50%" valign="top">
 
+### 📎 &nbsp;File Uploads
 Upload files for supported workflows.
 
 </td>
 </tr>
 <tr>
-<td width="50%">Image understanding
+<td width="50%" valign="top">
 
+### 🖼️ &nbsp;Image Understanding
 Work with image-based prompts.
 
 </td>
-<td width="50%">Responsive design
+<td width="50%" valign="top">
 
-Use the platform across devices.
+### 📱 &nbsp;Responsive Design
+Use the platform seamlessly across devices.
 
 </td>
 </tr>
-</table>Designed for your devices
+</table>
 
-<div align="center"><img src="https://img.shields.io/badge/DESKTOP-29251F?style=flat-square"/>
-<img src="https://img.shields.io/badge/ANDROID-756B60?style=flat-square"/>
-<img src="https://img.shields.io/badge/iOS-B56B4B?style=flat-square"/></div>A closer look at the design
-
-- Warm, minimal visual identity
-- Clean and readable interface
-- Simple navigation
-- Responsive layouts
-- Focus on the conversation experience
+<br/>
 
 ---
 
-Experience Fable Claude
+## ✦ Designed for Your Devices
 
-<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:EAE2D6,100:F5F0E8&height=130&section=footer&text=Start%20a%20conversation.&fontSize=28&fontColor=29251F&animation=fadeIn" width="100%"/><br/><a href="https://fableclaude.netlify.app/">
-<img src="https://img.shields.io/badge/LAUNCH%20FABLE%20CLAUDE-D97757?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-</a><br/><br/>
+<div align="center">
+
+<img src="https://img.shields.io/badge/DESKTOP-29251F?style=for-the-badge&logo=apple&logoColor=F5F0E8" alt="Desktop" />
+&nbsp;
+<img src="https://img.shields.io/badge/ANDROID-756B60?style=for-the-badge&logo=android&logoColor=F5F0E8" alt="Android" />
+&nbsp;
+<img src="https://img.shields.io/badge/iOS-B56B4B?style=for-the-badge&logo=apple&logoColor=F5F0E8" alt="iOS" />
+
+<br/>
+
+<sub>One interface. Every screen.</sub>
+
+</div>
+
+<br/>
+
+---
+
+## ✦ Design Principles
+
+<table>
+<tr>
+<td width="20%" align="center"><b>🌿 Warm</b><br/><sub>A minimal, welcoming visual identity</sub></td>
+<td width="20%" align="center"><b>📖 Readable</b><br/><sub>Clean type and generous spacing</sub></td>
+<td width="20%" align="center"><b>🧭 Simple</b><br/><sub>Navigation that needs no manual</sub></td>
+<td width="20%" align="center"><b>📐 Responsive</b><br/><sub>Layouts that adapt to any screen</sub></td>
+<td width="20%" align="center"><b>💬 Focused</b><br/><sub>The conversation always comes first</sub></td>
+</tr>
+</table>
+
+<br/>
+
+<div align="center">
+
+**The palette**
+
+<img src="https://img.shields.io/badge/PARCHMENT-F5F0E8?style=flat-square&labelColor=29251F&color=F5F0E8" alt="Parchment F5F0E8" />
+<img src="https://img.shields.io/badge/SAND-EAE2D6?style=flat-square&labelColor=29251F&color=EAE2D6" alt="Sand EAE2D6" />
+<img src="https://img.shields.io/badge/CLAY-D97757?style=flat-square&labelColor=29251F&color=D97757" alt="Clay D97757" />
+<img src="https://img.shields.io/badge/TERRACOTTA-B56B4B?style=flat-square&labelColor=29251F&color=B56B4B" alt="Terracotta B56B4B" />
+<img src="https://img.shields.io/badge/STONE-756B60?style=flat-square&labelColor=29251F&color=756B60" alt="Stone 756B60" />
+<img src="https://img.shields.io/badge/INK-29251F?style=flat-square&labelColor=29251F&color=29251F" alt="Ink 29251F" />
+
+</div>
+
+<br/>
+
+---
+
+<div align="center">
+
+<h2>✦ Experience Fable Claude</h2>
+
+<a href="https://fableclaude.netlify.app/">
+  <img src="https://img.shields.io/badge/LAUNCH%20FABLE%20CLAUDE-D97757?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Launch Fable Claude" />
+</a>
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:EAE2D6,50:EFE7DA,100:F5F0E8&height=150&section=footer&text=Start%20a%20conversation.&fontSize=28&fontColor=29251F&fontAlignY=62&animation=fadeIn" width="100%" alt="Start a conversation" />
 
 <sub>Made with care by the Fable Claude project.</sub>
+<br/>
+<sub>© 2026 Fable Claude</sub>
 
-<br/><sub>© 2026 Fable Claude</sub>
+</div>
 
-</div>---
+<br/>
 
-<sub>Disclaimer: Fable Claude is an independent project and is not affiliated with, endorsed by, or sponsored by Anthropic. Claude is a product and trademark of Anthropic. Model and feature availability may change.</sub>
+---
+
+<sub><b>Disclaimer:</b> Fable Claude is an independent project and is not affiliated with, endorsed by, or sponsored by Anthropic. Claude is a product and trademark of Anthropic. Model and feature availability may change.</sub>
