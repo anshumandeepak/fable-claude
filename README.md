@@ -94,7 +94,7 @@ Explore the Fable Claude interface.
 </p>03 — AI CHAT INTERFACE
 
 <p align="center">
-  <img src="chat-interface.png" width="100%" alt="Fable Claude chat interface"/>
+  <img src="chat-i.png" width="100%" alt="Fable Claude chat interface"/>
 </p>04 — MOBILE EXPERIENCE
 
 <p align="center">
