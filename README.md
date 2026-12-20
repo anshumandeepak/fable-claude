@@ -1,105 +1,76 @@
-FABLE CLAUDE
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:F5F0E8,100:EAE2D6&height=190&section=header&text=FABLE%20CLAUDE&fontSize=48&fontColor=29251F&fontAlignY=42&desc=An%20AI%20experience%20made%20accessible&descSize=14&descColor=756B60&animation=fadeIn" width="100%" /><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=400&size=16&duration=3500&pause=1200&color=B56B4B&center=true&vCenter=true&width=600&lines=AI+conversations%2C+made+simple.;A+clean+experience+across+your+devices.;One+place+for+your+AI+workflow." alt="Animated tagline" /><br/><a href="https://fableclaude.netlify.app/">
+  <img src="https://img.shields.io/badge/EXPLORE%20FABLE%20CLAUDE-Launch%20Platform-D97757?style=for-the-badge&labelColor=29251F" alt="Launch Fable Claude"/>
+</a>
+<a href="#features">
+  <img src="https://img.shields.io/badge/EXPLORE-Features-EAE2D6?style=for-the-badge&labelColor=756B60" alt="Explore features"/>
+</a><br/><br/>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0D0D10&height=190&section=header&text=FABLE%20CLAUDE&fontSize=48&fontColor=EAE8F0&fontAlignY=42&desc=Artificial%20Intelligence%2C%20Made%20Accessible.&descSize=14&descColor=A6A2AE&animation=fadeIn" width="100%" alt="Fable Claude"/>
-</p><p align="center">
-  <a href="https://fableclaude.netlify.app/">
-    <img src="https://img.shields.io/badge/EXPLORE%20FABLE%20CLAUDE-FFFFFF?style=for-the-badge&logoColor=000000&labelColor=FFFFFF" alt="Explore Fable Claude"/>
-  </a>
-</p><p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=400&size=16&duration=3500&pause=1200&color=A6A2AE&center=true&vCenter=true&width=550&lines=One+platform.+Multiple+possibilities.;A+simple+way+to+experience+Claude+AI.;Designed+for+everyday+use." alt="Fable Claude introduction"/>
-</p><p align="center">
-  <sub>DESKTOP &nbsp; / &nbsp; ANDROID &nbsp; / &nbsp; IOS</sub>
-</p>---
+A simple, accessible AI chat experience.
+
+</div>---
 
 About
 
-Fable Claude is an independent AI platform built to make Claude AI accessible through a clean, convenient and user-friendly experience.
+Fable Claude is an independent AI platform designed to make AI conversations easier to access through a clean, simple interface.
 
-Explore available Claude models, manage conversations and interact with AI from virtually any device.
+Whether you're using a desktop, Android phone or iPhone, Fable Claude aims to provide a consistent experience across devices.
 
-No unnecessary complexity. Just an accessible AI experience.
+Screenshots
 
-<p align="center">
-  <a href="https://fableclaude.netlify.app/">
-    <img src="https://img.shields.io/badge/OPEN%20LIVE%20PLATFORM-252329?style=for-the-badge&logo=googlechrome&logoColor=FFFFFF" alt="Open live platform"/>
-  </a>
-</p>---
+<div align="center">Homepage
+
+<img src="homepage.png" width="90%" alt="Fable Claude homepage"/>Login
+
+<img src="login.png" width="90%" alt="Fable Claude login page"/>Chat interface
+
+<img src="chat-interface.png" width="90%" alt="Fable Claude chat interface"/>Mobile experience
+
+<img src="mobile-view.png" width="45%" alt="Fable Claude mobile view"/>Features
+
+<img src="features.png" width="90%" alt="Fable Claude features"/></div>---
 
 Features
 
 Feature| Description
-Claude AI| Access available Claude models.
-Free Access| No paid Fable Claude subscription required.
-Simple Login| Straightforward account access.
-Chat History| Keep previous conversations.
-File Uploads| Upload files for AI interactions.
-Image Understanding| Interact using images.
-Cross-platform| Desktop, Android and iOS support.
+AI Conversations| Chat through a clean interface
+Model Access| Explore available Claude models
+Chat History| Keep track of previous conversations
+File Uploads| Upload files for supported workflows
+Image Understanding| Work with image-based prompts
+Simple Login| Sign in to access the platform
+Responsive Design| Designed for desktop and mobile
+
+Available across devices
+
+<div align="center"><img src="https://img.shields.io/badge/Desktop-Supported-29251F?style=flat-square"/>
+<img src="https://img.shields.io/badge/Android-Supported-756B60?style=flat-square"/>
+<img src="https://img.shields.io/badge/iOS-Supported-B56B4B?style=flat-square"/></div>Technology & Access
+
+Fable Claude is an independent web project focused on providing a straightforward AI experience.
+
+- Web-based platform
+- Responsive interface
+- Account-based access
+- Designed for multiple screen sizes
+
+Try Fable Claude
+
+<div align="center"><a href="https://fableclaude.netlify.app/">
+  <img src="https://img.shields.io/badge/OPEN%20FABLE%20CLAUDE-D97757?style=for-the-badge&logo=googlechrome&logoColor=F5F0E8" alt="Open Fable Claude"/>
+</a><br/><br/>
+
+Experience it yourself.
+
+</div>---
+
+Disclaimer
+
+Fable Claude is an independent project and is not affiliated with, endorsed by, or sponsored by Anthropic. Claude is a product and trademark of Anthropic. Availability of models and features may change.
 
 ---
 
-Experience across devices
+<div align="center"><sub>Made with care by the Fable Claude project.</sub>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/DESKTOP-AVAILABLE-252329?style=flat-square" />
-  <img src="https://img.shields.io/badge/ANDROID-AVAILABLE-252329?style=flat-square" />
-  <img src="https://img.shields.io/badge/IOS-AVAILABLE-252329?style=flat-square" />
-  <img src="https://img.shields.io/badge/IPAD-AVAILABLE-252329?style=flat-square" />
-</p>Access Fable Claude through your browser. No separate desktop application is required.
+<br/><sub>© 2026 Fable Claude</sub>
 
----
-
-Interface preview
-
-A closer look at the platform.
-
-Homepage
-
-<p align="center">
-  <img src="homepage.png" width="100%" alt="Fable Claude homepage"/>
-</p>Login experience
-
-<p align="center">
-  <img src="login.png" width="100%" alt="Fable Claude login"/>
-</p>AI conversation
-
-<p align="center">
-  <img src="chat-interface.png" width="100%" alt="Fable Claude chat interface"/>
-</p>Mobile experience
-
-<p align="center">
-  <img src="mobile-view.png" width="100%" alt="Fable Claude mobile experience"/>
-</p>Platform features
-
-<p align="center">
-  <img src="features.png" width="100%" alt="Fable Claude features"/>
-</p>---
-
-Our philosophy
-
-We believe access to AI should be simple.
-
-Fable Claude aims to bring a convenient AI experience to people across devices, without unnecessary barriers.
-
----
-
-Experience Fable Claude
-
-<p align="center">
-  <a href="https://fableclaude.netlify.app/">
-    <img src="https://img.shields.io/badge/LAUNCH%20FABLE%20CLAUDE-FFFFFF?style=for-the-badge&logoColor=000000" alt="Launch Fable Claude"/>
-  </a>
-</p><p align="center">
-  <a href="https://fableclaude.netlify.app/">
-    fableclaude.netlify.app
-  </a>
-</p>---
-
-<p align="center">
-  <sub>INDEPENDENTLY BUILT · DESIGNED FOR ACCESSIBILITY</sub>
-</p><p align="center">
-  <b>FABLE CLAUDE</b>
-</p><p align="center">
-  <sub>Not affiliated with or endorsed by Anthropic. Claude is a product and trademark of Anthropic. Model availability and access conditions may change.</sub>
-</p>
+</div>
