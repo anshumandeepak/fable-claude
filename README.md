@@ -4,9 +4,11 @@ Your AI Experience. Free, Accessible, Everywhere.
 
 Fable Claude is an independent AI platform designed to make Claude AI accessible to everyone through a simple, modern and user-friendly experience.
 
-🌐 "🚀 TRY FABLE CLAUDE NOW" (https://fableclaude.netlify.app/)
-
----
+<p align="center">
+  <a href="https://fableclaude.netlify.app/">
+    <img src="https://img.shields.io/badge/🚀_TRY_FABLE_CLAUDE-Visit_Now-blueviolet?style=for-the-badge" alt="Try Fable Claude">
+  </a>
+</p>---
 
 🚀 About Fable Claude
 
@@ -26,39 +28,45 @@ Our goal is to make AI accessible across devices while providing a convenient an
 - 💻 Desktop Support – Access through desktop browsers.
 - 🌍 Anywhere Access – Use the platform across supported devices.
 
-📸 Screenshots
-
-🏠 Homepage
-
-"Fable Claude Homepage" (homepage.png)
-
-🔐 Login Experience
-
-"Fable Claude Login" (login.png)
-
-💬 AI Chat Interface
-
-"Fable Claude Chat" (chat-interface.png)
-
-📱 Mobile Experience
-
-"Fable Claude Mobile" (mobile-view.png)
-
-✨ Platform Features
-
-"Fable Claude Features" (features.png)
-
 ---
+
+📸 Screenshots & Preview
+
+Explore the Fable Claude interface.
+
+🏠 1. Homepage
+
+<p align="center">
+  <img src="homepage.png" alt="Fable Claude Homepage" width="100%">
+</p>🔐 2. Login Experience
+
+<p align="center">
+  <img src="login.png" alt="Fable Claude Login" width="100%">
+</p>💬 3. AI Chat Interface
+
+<p align="center">
+  <img src="chat-interface.png" alt="Fable Claude Chat Interface" width="100%">
+</p>📱 4. Mobile Experience
+
+<p align="center">
+  <img src="mobile-view.png" alt="Fable Claude Mobile Experience" width="100%">
+</p>✨ 5. Platform Features
+
+<p align="center">
+  <img src="features.png" alt="Fable Claude Features" width="100%">
+</p>---
 
 🌍 Available Across Devices
 
 Platform| Availability
-Windows / Desktop| ✅
-Android| ✅
-iOS| ✅
-iPad| ✅
+💻 Windows / Desktop| ✅
+📱 Android| ✅
+🍎 iOS| ✅
+📲 iPad| ✅
 
-No separate desktop application is required; access is through the website.
+No separate desktop application is required. Access Fable Claude through your browser.
+
+---
 
 🎯 Our Mission
 
@@ -66,13 +74,17 @@ To make powerful AI experiences more accessible, convenient and easy to use.
 
 We believe everyone should have the opportunity to explore AI without unnecessary barriers.
 
+---
+
 🔗 Try Fable Claude
 
 Ready to experience it?
 
-"🚀 LAUNCH FABLE CLAUDE" (https://fableclaude.netlify.app/)
-
-🌐 Website: https://fableclaude.netlify.app/
+<p align="center">
+  <a href="https://fableclaude.netlify.app/">
+    <img src="https://img.shields.io/badge/OPEN_FABLE_CLAUDE-🚀_LAUNCH_NOW-6C4CF1?style=for-the-badge" alt="Launch Fable Claude">
+  </a>
+</p>Website: https://fableclaude.netlify.app/
 
 ---
 
@@ -96,4 +108,6 @@ Claude is a product and trademark of Anthropic. Model availability and access co
 
 ---
 
-Made with ❤️ for AI accessibility.
+<p align="center">
+  **Made with ❤️ for AI accessibility.**
+</p>
